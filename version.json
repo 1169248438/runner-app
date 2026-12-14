@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "htmlUrl": "https://1169248438.github.io/runner-app/index.html",
   "apkUrl": "",
-  "note": "新版图标、Q弹开屏动画、跑单装备推荐列表（本机图片与数据）。"
+  "note": "移除外壳深色标题条，适配全面屏顶部与底部导航留白。"
 }
